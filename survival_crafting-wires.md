@@ -9,7 +9,7 @@ The raw cable is the first step in creating circuits and subsequent power blocks
 ### Crafting Raw Cables
 To craft raw cables, one [copper ingot](survival_getting-copper) can be split in the crafting table. One copper ingot turns into three raw cables.
 
-![One copper ingot with three raw cables as output](recipe_raw-cable.png)
+![One copper ingot yields three raw cables as output](recipe_raw-cable.png)
 
 ## Insulating Cables
 Raw cables can be crafted with [insulation](survival_insulation) to make [colored cables](features_cables). Only cables of the same color connect, with the exception of raw cables. As a result, raw cables can be used as a bridge between two different colors of cable. Insulated cables, other than giving a way to distinguish connections within circuits, are mostly used for decoration.
