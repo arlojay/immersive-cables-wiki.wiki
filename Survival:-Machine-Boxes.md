@@ -1,5 +1,5 @@
 # Machine Boxes
-Machine boxes are the core building block of [electrical components](../#features). They are used to craft [Switches](./Features:-Switch), [Signal Modifiers](./Features:-Signal-Modifiers), and other things.
+Machine boxes are the core building block of [electrical components](./#features). They are used to craft [Switches](./Features:-Switch), [Signal Modifiers](./Features:-Signal-Modifiers), and other things.
 
 Machine boxes do not have any physical usage, and are primarily used as an ingredient for other items in Immersive Cables. It does not interact with anything, and can be used as a decorative block.
 
