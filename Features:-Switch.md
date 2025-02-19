@@ -1,5 +1,5 @@
 # Switch
-![Switch banner](switch-banner.png)
+![Switch banner](https://github.com/user-attachments/assets/4ec46baf-5f40-4d48-82a5-bccfc930bc8a)
 
 Switches provide power to a [cable](features_cables) connection. They do not require any external power to run, and generate energy on their own. 
 
@@ -8,9 +8,9 @@ Interacting with the block will switch it from an `off` state to an `on` state, 
 
 Switches, like other powering blocks, can directly power adjacent blocks. For example, an [Electric Lamp](features_electric-lamp) or [Inverter](features_signal-modifiers#inverter) can be directly powered by activating the switch.
 
-![A switch, enabled, next to a cable](switch-example.png)
+![A switch, enabled, next to a cable](https://github.com/user-attachments/assets/a061796b-3691-463c-aaf0-cddcdb2e277e)
 
 ## Crafting
 The switch can be crafted with a [Machine Box](survival_machine-box), two [Rubber Balls](data:text/plain,rubber%20ball%20recipe), and six [Raw Cables](survival_crafting-wires).
 
-![Six raw cables on the left and right, two rubber on the top and bottom, and a machine box in the middle](recipe_machine-box.png)
+![Six raw cables on the left and right, two rubber on the top and bottom, and a machine box in the middle](https://github.com/user-attachments/assets/eb5a5270-7f38-43a1-8992-65e81c1389bc)
