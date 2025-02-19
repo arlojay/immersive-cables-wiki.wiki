@@ -18,6 +18,6 @@ Immersive Cables is a mod developed by [arlojay](https://www.arlojay.com/) that 
 * [Machine Boxes](./Survival:-Machine-Boxes)
 
 ## Development
-* [Events](./Development:-events)
+* [Events and Tags](./Development:-Events-and-Tags)
 * [Adding a signal modifier](./Development:-Signal-Modifiers)
 * [Integration with mods](./Development:-Integration)
