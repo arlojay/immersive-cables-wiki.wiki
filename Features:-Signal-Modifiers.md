@@ -9,6 +9,6 @@ The inverter takes a signal in the input (green end) and inverts it, giving the 
 ![Inverter inverting a signal from a switch, disabling the lamp on the other side](inverter-example.png)
 
 ### Crafting the Inverter
-The inverter recipe takes two gold ingots, one [Machine Box](survival_machine-box), and two [Raw Cables](survival_crafting-wires).
+The inverter recipe takes two gold ingots, one [Machine Box](Survival:-Machine-Box), and two [Raw Cables](Survival:-Crafting-Wires).
 
 ![A machine box in the center, two gold ingots on the left and right, and two cables on the top and bottom](recipe_inverter.png)
