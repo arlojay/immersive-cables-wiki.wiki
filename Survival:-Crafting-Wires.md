@@ -18,6 +18,6 @@ Raw cables can be crafted with [insulation](./Survival:-Insulation) to make [col
 
 <br />
 
-Alternatively, white cables can be recolored with [pigment](https://github.com/arlojay/cr-pigments).
+Alternatively, white cables can be recolored with [pigment](https://github.com/arlojay/cr-pigments/wiki).
 
 ![A piece of pigment surrounded by white cables](https://github.com/user-attachments/assets/9e5238c9-e161-4781-b3d1-898c3d38d496)
