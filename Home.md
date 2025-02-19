@@ -1,7 +1,7 @@
 # Welcome to the Immersive Cables wiki!
 *WIKI UNDER DEVELOPMENT! SOME PAGES MAY NOT WORK CORRECTLY.*
 
-Immersive Cables is a mod developed by [arlojay](https://www.arlojay.com/) that adds different types of logical devices to [Cosmic Reach](https://finalforeach.itch.io/cosmic-reach).
+Immersive Cables is a mod developed by [arlojay](https://arlojay.com/) that adds different types of logical devices to [Cosmic Reach](https://finalforeach.itch.io/cosmic-reach).
 
 ![Immersive Cables Banner](https://github.com/user-attachments/assets/4cee6373-6325-472f-9aa9-fd0b4e2038d0)
 
