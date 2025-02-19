@@ -21,3 +21,7 @@ Immersive Cables is a mod developed by [arlojay](https://arlojay.com/) that adds
 * [Events and Tags](./Development:-Events-and-Tags)
 * *[Adding a signal modifier](Development:-Signal-Modifiers): Work in progress*
 * *[Integration with mods](Development:-Integration): Work in progress*
+
+
+### Credits
+* [@sirninjamonkey](https://bsky.app/profile/sirninjamonkey.bsky.social) for making the recipe screenshots
