@@ -5,17 +5,17 @@ Immersive Cables is a mod developed by [arlojay](https://www.arlojay.com/) that 
 ![Immersive Cables Banner](https://example.com/example.png)
 
 ## Features
-* [Cables](./features/cables/)
-* [Switch](./features/switch/)
-* [Electric Lamp](./features/lamp/)
-* [Signal Modifiers](./features/signal-modifiers/)
+* [Cables](./features_cables/)
+* [Switch](./features_switch/)
+* [Electric Lamp](./features_lamp/)
+* [Signal Modifiers](./features_signal-modifiers/)
 
 ## Survival
-* [Getting Copper](./survival/getting-copper/)
-* [Machine Boxes](./survival/machine-boxes/)
-* [Crafting Wires](./survival/crafting-wires/)
+* [Getting Copper](./survival_getting-copper/)
+* [Machine Boxes](./survival_machine-boxes/)
+* [Crafting Wires](./survival_crafting-wires/)
 
 ## Development
-* [Events](./development/events/)
-* [Adding a signal modifier](./development/events/)
-* [Integration with mods](./development/events/)
+* [Events](./development_events/)
+* [Adding a signal modifier](./development_signal-modifiers/)
+* [Integration with mods](./development_integration/)
