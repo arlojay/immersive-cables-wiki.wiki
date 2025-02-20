@@ -8,7 +8,7 @@ Insulation does not have any physical usage, and is primarily used as an ingredi
 ## Crafting
 Insulation can be created by smelting glass in a furnace.
 
-![Glass in a furnace, yielding insulation](https://github.com/user-attachments/assets/2597878f-5ac9-4ff6-8d1a-661dd94c1d3f)
+![Glass in a furnace, yielding insulation](https://github.com/user-attachments/assets/e7f6e3c5-6a1e-4a35-8e05-d9acc3d9fd40)
 
 White insulation can later be recolored with [pigments](https://github.com/arlojay/cr-pigments/wiki)
 
