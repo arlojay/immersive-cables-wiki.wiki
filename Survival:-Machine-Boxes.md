@@ -7,4 +7,4 @@ Machine boxes do not have any physical usage, and are primarily used as an ingre
 
 ## Crafting
 Two machine boxes can be crafted with six rubber, two [copper ingots](./Survival:-Getting-Copper), and an aluminum panel.
-![An aluminum panel in the middle, two copper ingots on either side, and six rubber on the top and bottom yields two machine boxes](https://github.com/user-attachments/assets/505503d2-c8a4-4621-a4e8-ebcb06ab2a72)
+![An aluminum panel in the middle, two copper ingots on either side, and six rubber on the top and bottom yields two machine boxes](https://github.com/user-attachments/assets/2e0e299c-df80-4e51-aa0a-d1dcaf4890fc)
