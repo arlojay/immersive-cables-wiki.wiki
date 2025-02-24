@@ -11,6 +11,6 @@ Switches, like other powering blocks, can directly power adjacent blocks. For ex
 ![A switch, enabled, next to a cable](https://github.com/user-attachments/assets/a061796b-3691-463c-aaf0-cddcdb2e277e)
 
 ## Crafting
-The switch can be crafted with a [Machine Box](./Survival:-Machine-Boxes), two [Components](./Survival:-Crafting-Components), two [Raw Cables](./Survival:-Crafting-Wires), and four [Iron Cables](./Survival:-Crafting-Wires#metal-wires).
+The switch can be crafted with a [Machine Box](./Survival:-Machine-Boxes), two [Components](./Survival:-Crafting-Components), two [Raw Cables](./Survival:-Crafting-Wires), and four [Iron Cables](./Survival:-Crafting-Wires#metal-cables).
 
 ![Four iron wire in corners, machine box at center, components to the left and right, and copper wire on top and bottom](https://github.com/user-attachments/assets/8f0ea063-ee52-41a2-8d24-3b00ebc587a8)
