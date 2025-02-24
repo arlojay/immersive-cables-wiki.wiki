@@ -16,6 +16,7 @@ Immersive Cables is a mod developed by [arlojay](https://arlojay.com/) that adds
 * [Crafting Wires](./Survival:-Crafting-Wires)
 * [Insulation](./Survival:-Insulation)
 * [Machine Boxes](./Survival:-Machine-Boxes)
+* [Crafting Components](./Survival:-Crafting-Components)
 
 ## Development
 * [Events and Tags](./Development:-Events-and-Tags)
