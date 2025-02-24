@@ -23,7 +23,9 @@ Alternatively, white cables can be recolored with [pigment](https://github.com/a
 ![A piece of pigment surrounded by white cables](https://github.com/user-attachments/assets/9e5238c9-e161-4781-b3d1-898c3d38d496)
 
 ## Metal Cables
-Metal cables are alternative forms of the raw cable which are used for crafting [components](./Features:-Signal-Modifiers). They can be made similarly to the raw cable, the only difference being the type of ingot used. For example, iron cable can be crafted with a single iron ingot. Currently, in addition to copper (raw) cables, there are iron, aluminum, and gold cables.
+Metal cables are alternative forms of the raw cable which are used for crafting [components](./Features:-Signal-Modifiers). They can be made similarly to the raw cable, the only difference being the type of ingot used. For example, iron cable can be crafted with a single iron ingot. Currently, in addition to copper (raw) cables, there are iron, aluminum, and gold cables. Apart from gold, which yields twelve, most cables recipes yield six from one ingot.
+
+Metal cables other than copper cannot be [insulated](#insulating-cables).
 
 ![Aluminum Cable](https://github.com/user-attachments/assets/03ec8fbe-5f88-4160-9b68-11a58c55e325)
 
