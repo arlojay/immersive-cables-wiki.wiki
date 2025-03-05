@@ -10,11 +10,14 @@ Immersive Cables is a mod developed by [arlojay](https://arlojay.com/) that adds
 * [Switch](./Features:-Switch)
 * [Electric Lamp](./Features:-Electric-Lamp)
 * [Signal Modifiers](./Features:-Signal-Modifiers)
+* [Block User](./Features:-Block-User)
+* [Laser Receiver](./Features:-Laser-Receiver)
 
 ## Survival
 * [Getting Copper](./Survival:-Getting-Copper)
 * [Crafting Wires](./Survival:-Crafting-Wires)
 * [Insulation](./Survival:-Insulation)
+* [Chromatic Glass](./Survival:-Chromatic-Glass)
 * [Machine Boxes](./Survival:-Machine-Boxes)
 * [Crafting Components](./Survival:-Crafting-Components)
 
