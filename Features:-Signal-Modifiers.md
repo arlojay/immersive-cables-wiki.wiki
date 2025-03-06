@@ -78,7 +78,7 @@ The Inverted Transistor behaves very similarly to the transistor, except the sid
 ### Crafting the Inverted Transistor
 The Locking Transistor Component takes one [Transistor Component](#crafting-the-transistor) and one [Inverter Component](#crafting-the-inverter).
 
-![Inverter component with a transistor component, yielding an inverted transistor component](https://github.com/user-attachments/assets/07123655-e6c6-413f-9f29-e27c10b45073)
+![Inverter component with a transistor component, yielding an inverted transistor component](https://github.com/user-attachments/assets/b267512e-691d-4f1a-815a-91f86ae408db)
 ![Inverted transistor component with component housing](https://github.com/user-attachments/assets/1d1d37e6-eb12-4196-b84a-8d266106b35d)
 
 ---
@@ -91,7 +91,7 @@ The Pulser is a unique signal modifier. When the input is powered, it acts like 
 ### Crafting the Pulser
 The Pulser Component takes one [Locking Transistor Component](#crafting-the-locking-transistor), one [Inverter Component](#crafting-the-inverter), and one [Capacitor](#crafting-the-capacitor).
 
-![Inverter component with a transistor component, yielding an inverted transistor component](https://github.com/user-attachments/assets/6d75fa7d-b7b5-46e8-8886-6d5185d08a01)
+![One locking transistor, capacitor, and inverter component, yielding a pulser component](https://github.com/user-attachments/assets/472f50c9-a83c-4866-89bc-39766bf0c5d8)
 
 **The pulser requires a machine box instead of a component housing when crafting the block.**
 
