@@ -67,3 +67,32 @@ The Locking Transistor Component takes one [Transistor Component](#crafting-the-
 
 ![Transistor, four gold wire, and four copper wire](https://github.com/user-attachments/assets/86f0a3a1-1bb7-4fea-9195-2e3b60d6a667)
 ![Locking transistor component with component housing](https://github.com/user-attachments/assets/1fc4e27e-3f03-40cb-a756-c5f81550c6e5)
+
+---
+
+# Inverted Transistor
+The Inverted Transistor behaves very similarly to the transistor, except the side inputs are inverted. For example, the input signal will only be carried if none of the side inputs are enabled.
+
+![A switch powering a lamp through an inverted transistor, the signal allowed to pass because no side inputs are enabled](https://github.com/user-attachments/assets/b62f61cf-7dc4-4ccd-977b-59476121da53)
+
+### Crafting the Inverted Transistor
+The Locking Transistor Component takes one [Transistor Component](#crafting-the-transistor) and one [Inverter Component](#crafting-the-inverter).
+
+![Inverter component with a transistor component, yielding an inverted transistor component](https://github.com/user-attachments/assets/07123655-e6c6-413f-9f29-e27c10b45073)
+![Inverted transistor component with component housing](https://github.com/user-attachments/assets/1d1d37e6-eb12-4196-b84a-8d266106b35d)
+
+---
+
+# Pulser
+The Pulser is a unique signal modifier. When the input is powered, it acts like a diode, powering the output side. After one tick, the output side turns off again. It remains disabled until the input is unpowered and powered once again.
+
+![A switch powering a pulser, which in turn powers a lamp for only one tick](https://github.com/user-attachments/assets/b8e2d64a-ee8c-48b6-95b8-d369bbfb82ed)
+
+### Crafting the Pulser
+The Pulser Component takes one [Locking Transistor Component](#crafting-the-locking-transistor), one [Inverter Component](#crafting-the-inverter), and one [Capacitor](#crafting-the-capacitor).
+
+![Inverter component with a transistor component, yielding an inverted transistor component](https://github.com/user-attachments/assets/6d75fa7d-b7b5-46e8-8886-6d5185d08a01)
+
+**The pulser requires a machine box instead of a component housing when crafting the block.**
+
+![Pulser component with a machine box](https://github.com/user-attachments/assets/78da69b3-53a8-4283-8f12-699c8f2305fd)
