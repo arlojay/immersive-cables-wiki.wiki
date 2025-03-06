@@ -7,7 +7,8 @@ When the Block User is powered, by [Cable](./Features:-Cables), [Switch](./Featu
 
 ## Crafting the Block User
 The Block User is crafted with three [Insulation](./Survival:-Insulation), two rubber balls, a [Machine Box](./Survival:-Machine-Boxes), and an aluminum shovel. Any color of insulation can be used, and the recipe can be flipped horizontally.
-![Machine box in center, two rubber balls on top and bottom, three insulation on the left, and an aluminum shovel on the center right](https://github.com/user-attachments/assets/8f088604-8323-4104-8800-1bae4bdb30d6)
+
+![Machine box in center, two rubber balls on top and bottom, three insulation on the left, and an aluminum shovel on the center right](https://github.com/user-attachments/assets/e361c4a3-6f48-404b-9f3e-0cf2442e144c)
 
 
 
