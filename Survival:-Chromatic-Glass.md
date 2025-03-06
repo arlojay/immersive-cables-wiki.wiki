@@ -11,4 +11,4 @@ Chromatic glass is safe to be used as a decorative block.
 ## Crafting
 Magma (obtained by smelting stone) can be smelted in a furnace to yield Chromatic Glass.
 
-![Magma being smelting in a furnace, yielding Chromatic Glass](https://github.com/user-attachments/assets/89b023eb-1d08-4df2-90f0-55899600d74c)
+![Magma being smelting in a furnace, yielding Chromatic Glass](https://github.com/user-attachments/assets/c36a6cb7-c93b-4f2d-8c67-3907129130a5)
